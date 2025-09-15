@@ -1,0 +1,71 @@
+.hero-video {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background-color: black;
+}
+
+.bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 50%;
+    color: white;
+    padding: 0rem 1rem;
+}
+h1 {
+    font-family: "Noto Serif", serif;
+}
+h2{
+    font-family: "Noto Serif", serif;
+}
+.section {
+    padding-top:50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.seccion-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: chartreuse;
+    margin-bottom: 40px;
+    font-family: "Noto Serif", serif;
+    
+}
+.Cardreseña img{
+    object-fit: cover;
+    height: 100px;
+    width: 100%;
+}
+.card-body {
+    background-color: #2b7083c0;
+    text-align: center;
+}
+.nav-link:hover{
+    color: cyan
+}
+.cardtitle2{
+   background-color: #2b7083c0;
+    text-align: center;
+}
+.segundocard{
+    background-color: black;
+}
+.segundocard img{
+    object-fit: cover;
+    height: 100px;
+    width: 100%;
+}
